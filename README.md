@@ -1,6 +1,6 @@
 # Simran Koshta
 
-\<table> \<tr> \<td width="43%" align="center" valign="middle"> \<img src="assets/profile-ascii.png" width="100%" alt="ASCII art portrait"/> \</td> \<td width="57%" valign="middle">
+\<table> \<tr> \<td width="43%" align="center" valign="middle"> \<img src="./profile-ascii.png" width="100%" alt="ASCII art portrait"/> \</td> \<td width="57%" valign="middle">
 
 \<p>\<strong>\<code>THE SHORT VERSION\</code>\</strong>\</p>
 
