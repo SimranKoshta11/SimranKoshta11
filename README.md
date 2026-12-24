@@ -5,7 +5,7 @@
 <img src="./profile-ascii.png" width="100%" alt="Simran Koshta"/>
 </td>
 <td width="60%" valign="middle">
-<p><strong>Simran Koshta</strong></p>
+<h1><strong>Simran Koshta</strong></h1>
 <h2>Building with logic. Engineering with purpose.</h2>
 <p>I'm a Computer Science undergraduate at <strong>NIT Calicut (2023–2027)</strong>, passionate about building reliable software and understanding how systems work.</p>
 <p>My experience spans full-stack and mobile development, algorithmic problem-solving, and deep learning research. As a Summer Research Intern, I work on MRI-based epilepsy detection and FCD lesion segmentation using 3D nnU-Net.</p>
